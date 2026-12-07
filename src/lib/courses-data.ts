@@ -1183,7 +1183,7 @@ export const author = {
   ],
   contacts: [
     { label: 'GitHub', value: 'github.com/QuadDarv1ne', icon: 'Github', href: 'https://github.com/QuadDarv1ne' },
-    { label: 'Rutube', value: 'rutube.ru/channel/4218729', icon: 'Play', href: 'https://rutube.ru/channel/4218729/' },
+    { label: 'Rutube', value: 'rutube.ru/channel/83050882', icon: 'Play', href: 'https://rutube.ru/channel/83050882/' },
     { label: 'VK', value: 'vk.com/maestro7it', icon: 'MessageCircle', href: 'https://vk.com/maestro7it' },
     { label: 'ORCID', value: '0009-0007-7605-539X', icon: 'Fingerprint', href: 'https://orcid.org/0009-0007-7605-539X' },
     { label: 'Stepik', value: 'stepik.org/users/150943726', icon: 'GraduationCap', href: 'https://stepik.org/users/150943726/teach' },
